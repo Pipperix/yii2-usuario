@@ -57,7 +57,14 @@ use yii\web\IdentityInterface;
  * @property string                 $last_login_ip
  * @property int                    $password_changed_at
  * @property int                    $password_age
- *                                                         Defined relations:
+ * @property int                    $status
+ * @property string                 $password_reset_token
+ * @property string                 $language
+ * @property boolean                $rememberMe
+ * @property int                    $state
+ * @property int                    $created_by
+ * 
+ * Defined relations:
  * @property SocialNetworkAccount[] $socialNetworkAccounts
  * @property Profile                $profile
  */
@@ -204,6 +211,12 @@ class User extends ActiveRecord implements IdentityInterface
             'last_login_ip' => Yii::t('usuario', 'Last login IP'),
             'password_changed_at' => Yii::t('usuario', 'Last password change'),
             'password_age' => Yii::t('usuario', 'Password age'),
+            'language' => Yii::t('usuario', 'Language'),
+            'status' => Yii::t('usuario', 'Status'),
+            'state' => Yii::t('usuario', 'State'),
+            'created_by' => Yii::t('usuario', 'Created by'),
+            'rememberMe' => Yii::t('usuario', 'Remember Me'),
+            'password_reset_token' => Yii::t('usuario', 'Password Reset Token'),
         ];
     }
 
@@ -392,5 +405,41 @@ class User extends ActiveRecord implements IdentityInterface
     public function getAuthTfMobilePhone()
     {
         return $this->getAttribute('auth_tf_mobile_phone');
+    }
+
+    /**
+     * Returns the user who created this user
+     * @return \yii\db\ActiveQuery
+     */
+    public function getCreator()
+    {
+        return $this->hasOne(self::class, ['id' => 'created_by']);
+    }
+
+    /**
+     * Returns the user's name
+     * @return string|null
+     */
+    public function getName()
+    {
+        return $this->profile ? $this->profile->name : null;
+    }
+
+    /**
+     * Returns the user's surname
+     * @return string|null
+     */
+    public function getSurname()
+    {
+        return $this->profile ? $this->profile->surname : null;
+    }
+
+    /**
+     * Returns the user's full name
+     * @return string
+     */
+    public function getFullName()
+    {
+        return $this->profile ? ($this->profile->name . ' ' . $this->profile->surname) : $this->username;
     }
 }

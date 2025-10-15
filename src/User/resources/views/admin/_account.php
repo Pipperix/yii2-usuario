@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use yii\bootstrap\ActiveForm;
+use yii\bootstrap4\ActiveForm;
 use yii\helpers\Html;
 
 /** @var yii\web\View $this */
@@ -22,21 +22,15 @@ use yii\helpers\Html;
 
 <?php $form = ActiveForm::begin(
     [
-        'layout' => 'horizontal',
         'enableAjaxValidation' => true,
         'enableClientValidation' => false,
-        'fieldConfig' => [
-            'horizontalCssClasses' => [
-                'wrapper' => 'col-sm-9',
-            ],
-        ],
     ]
 ); ?>
 
 <?= $this->render('/admin/_user', ['form' => $form, 'user' => $user]) ?>
 
-<div class="form-group">
-    <div class="col-lg-offset-3 col-lg-9">
+<div class="form-group d-flex justify-content-center">
+    <div class="w-75">
         <?= Html::submitButton(Yii::t('usuario', 'Update'), ['class' => 'btn btn-block btn-success']) ?>
     </div>
 </div>

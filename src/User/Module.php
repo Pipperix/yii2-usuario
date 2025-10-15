@@ -91,7 +91,7 @@ class Module extends BaseModule
      * @see AccessRuleFilter
      */
     public $gdprConsentExcludedUrls = [
-        'user/settings/*'
+        'user/profile/*'
     ];
     /**
      * @var bool whether to enable two factor authentication or not

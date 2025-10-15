@@ -24,16 +24,9 @@ use yii\helpers\Html;
     ]
 ) ?>
 
-<div class="row">
-    <div class="col-md-12">
-        <div class="panel panel-default">
-            <div class="panel-heading">
-                <h3 class="panel-title"><?= Html::encode($this->title) ?></h3>
-            </div>
-            <div class="panel-body">
-                <?= $this->render('/shared/_menu') ?>
-                <?= $content ?>
-            </div>
-        </div>
+<div class="container-fluid px-0">
+    <div class="tab-wrapper">
+        <?= $this->render('/shared/_menu') ?>
+        <?= $content ?>
     </div>
 </div>

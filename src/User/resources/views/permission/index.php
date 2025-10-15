@@ -25,9 +25,10 @@ $this->params['breadcrumbs'][] = $this->title;
 ?>
 
 <?php $this->beginContent($module->viewPath . '/shared/admin_layout.php') ?>
-<div class="table-responsive">
+<div class="table-responsive d-flex p-3">
 <?= GridView::widget(
     [
+        'options' => ['class' => 'flex-grow-1'],
         'dataProvider' => $dataProvider,
         'filterModel' => $searchModel,
         'layout' => "{items}\n{pager}",

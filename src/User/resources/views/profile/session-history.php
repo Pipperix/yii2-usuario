@@ -31,23 +31,22 @@ $this->params['breadcrumbs'][] = $this->title;
 <?= $this->render('/shared/_alert', ['module' => Yii::$app->getModule('user')]) ?>
 
 <div class="row">
-    <div class="col-md-3">
-        <?= $this->render('/settings/_menu') ?>
+    <div class="col-12 col-md-4 col-lg-3">
+        <?= $this->render('/profile/_menu') ?>
     </div>
-    <div class="col-md-9">
-        <div class="panel panel-default">
-            <div class="panel-heading">
-                <?= Html::encode($this->title) ?>
+    <div class="col-12 col-md-8 col-lg-9">
+        <div class="card">
+            <div class="card-header text-right">
                 <?= Html::a(
                     Yii::t('usuario', 'Terminate all sessions'),
-                    ['/user/settings/terminate-sessions'],
+                    ['/user/profile/terminate-sessions'],
                     [
-                        'class' => 'btn btn-danger btn-xs pull-right',
+                        'class' => 'btn btn-danger btn-xs',
                         'data-method' => 'post'
                     ]
                 ) ?>
             </div>
-            <div class="panel-body">
+            <div class="card-body">
 
                 <?php Pjax::begin(); ?>
 

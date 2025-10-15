@@ -21,14 +21,19 @@ use yii\widgets\ActiveForm;
 $this->title = Yii::t('usuario', 'Recover your password');
 $this->params['breadcrumbs'][] = $this->title;
 ?>
-<div class="row">
-    <div class="col-md-4 col-md-offset-4 col-sm-6 col-sm-offset-3">
-        <div class="panel panel-default">
-            <div class="panel-heading">
-                <h3 class="panel-title"><?= Html::encode($this->title) ?></h3>
-            </div>
-            <div class="panel-body">
-                <?php $form = ActiveForm::begin(
+
+<div class="site-login">
+    <a href="/site/login" class="d-flex align-items-center justify-content-center mb-4">
+        <img src="/img/logotipo.png" class="pcrt-logo" style="max-width:42px;" />
+        <div class="site-title">
+            <div class="type"><?= Yii::$app->params['name_first'] ?></div>
+            <div class="name"><?= Yii::$app->params['name_last'] ?></div>
+        </div>
+    </a>
+    <div class="card" style="max-width: 32.5rem;width: 100%;">
+        <div class="card-body">
+            <div class="title"><?= Html::encode($this->title) ?></div>
+            <?php $form = ActiveForm::begin(
                     [
                         'id' => $model->formName(),
                         'enableAjaxValidation' => true,

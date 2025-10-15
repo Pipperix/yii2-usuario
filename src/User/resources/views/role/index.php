@@ -26,46 +26,47 @@ $this->params['breadcrumbs'][] = $this->title;
 ?>
 
 <?php $this->beginContent($module->viewPath . '/shared/admin_layout.php') ?>
-<div class="table-responsive">
-<?= GridView::widget(
-    [
-        'dataProvider' => $dataProvider,
-        'filterModel' => $searchModel,
-        'layout' => "{items}\n{pager}",
-        'columns' => [
-            [
-                'attribute' => 'name',
-                'header' => Yii::t('usuario', 'Name'),
-                'options' => [
-                    'style' => 'width: 20%',
+<div class="table-responsive p-3">
+    <?= GridView::widget(
+        [
+            'options' => ['class' => 'flex-grow-1'],
+            'dataProvider' => $dataProvider,
+            'filterModel' => $searchModel,
+            'layout' => "{items}\n{pager}",
+            'columns' => [
+                [
+                    'attribute' => 'name',
+                    'header' => Yii::t('usuario', 'Name'),
+                    'options' => [
+                        'style' => 'width: 20%',
+                    ],
+                ],
+                [
+                    'attribute' => 'description',
+                    'header' => Yii::t('usuario', 'Description'),
+                    'options' => [
+                        'style' => 'width: 55%',
+                    ],
+                ],
+                [
+                    'attribute' => 'rule_name',
+                    'header' => Yii::t('usuario', 'Rule name'),
+                    'options' => [
+                        'style' => 'width: 20%',
+                    ],
+                ],
+                [
+                    'class' => ActionColumn::class,
+                    'template' => '{update} {delete}',
+                    'urlCreator' => function ($action, $model) {
+                        return Url::to(['/user/role/' . $action, 'name' => $model['name']]);
+                    },
+                    'options' => [
+                        'style' => 'width: 5%',
+                    ],
                 ],
             ],
-            [
-                'attribute' => 'description',
-                'header' => Yii::t('usuario', 'Description'),
-                'options' => [
-                    'style' => 'width: 55%',
-                ],
-            ],
-            [
-                'attribute' => 'rule_name',
-                'header' => Yii::t('usuario', 'Rule name'),
-                'options' => [
-                    'style' => 'width: 20%',
-                ],
-            ],
-            [
-                'class' => ActionColumn::class,
-                'template' => '{update} {delete}',
-                'urlCreator' => function ($action, $model) {
-                    return Url::to(['/user/role/' . $action, 'name' => $model['name']]);
-                },
-                'options' => [
-                    'style' => 'width: 5%',
-                ],
-            ],
-        ],
-    ]
-) ?>
+        ]
+    ) ?>
 </div>
 <?php $this->endContent() ?>

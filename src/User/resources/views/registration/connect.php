@@ -58,7 +58,7 @@ $this->params['breadcrumbs'][] = $this->title;
                     'usuario',
                     'If you already registered, sign in and connect this account on settings page'
                 ),
-                ['/user/settings/networks']
+                ['/user/profile/networks']
             ) ?>.
         </p>
     </div>

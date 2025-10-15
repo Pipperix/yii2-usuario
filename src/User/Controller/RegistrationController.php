@@ -135,13 +135,7 @@ class RegistrationController extends Controller
                     Yii::$app->session->setFlash('info', Yii::t('usuario', 'Your account has been created'));
                 }
                 $this->trigger(FormEvent::EVENT_AFTER_REGISTER, $event);
-                return $this->render(
-                    '/shared/message',
-                    [
-                        'title' => Yii::t('usuario', 'Your account has been created'),
-                        'module' => $this->module,
-                    ]
-                );
+                return $this->redirect(['/user/login']);
             }
             Yii::$app->session->setFlash('danger', Yii::t('usuario', 'User could not be registered.'));
         } else {
@@ -234,13 +228,14 @@ class RegistrationController extends Controller
             );
         }
 
-        return $this->render(
-            '/shared/message',
-            [
-                'title' => Yii::t('usuario', 'Account confirmation'),
-                'module' => $this->module,
-            ]
-        );
+        // return $this->render(
+        //     '/shared/message',
+        //     [
+        //         'title' => Yii::t('usuario', 'Account confirmation'),
+        //         'module' => $this->module,
+        //     ]
+        // );
+        return $this->redirect(['/user/profile']);
     }
 
     /**
@@ -285,15 +280,17 @@ class RegistrationController extends Controller
                 );
             }
 
-            return $this->render(
-                '/shared/message',
-                [
-                    'title' => $success
-                        ? Yii::t('usuario', 'A new confirmation link has been sent')
-                        : Yii::t('usuario', 'Unable to send confirmation link'),
-                    'module' => $this->module,
-                ]
-            );
+            return $this->redirect(['/user/login']);
+
+            // return $this->render(
+            //     '/shared/message',
+            //     [
+            //         'title' => $success
+            //             ? Yii::t('usuario', 'A new confirmation link has been sent')
+            //             : Yii::t('usuario', 'Unable to send confirmation link'),
+            //         'module' => $this->module,
+            //     ]
+            // );
         }
 
         return $this->render(

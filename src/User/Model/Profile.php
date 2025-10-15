@@ -27,6 +27,7 @@ use yii\db\ActiveRecord;
 /**
  * @property int    $user_id
  * @property string $name
+ * @property string $surname
  * @property string $public_email
  * @property string $gravatar_email
  * @property string $gravatar_id
@@ -88,6 +89,7 @@ class Profile extends ActiveRecord
             'gravatarEmailPattern' => ['gravatar_email', 'email'],
             'websiteUrl' => ['website', 'url'],
             'nameLength' => ['name', 'string', 'max' => 255],
+            'surnameLength' => ['surname', 'string', 'max' => 255],
             'publicEmailLength' => ['public_email', 'string', 'max' => 255],
             'gravatarEmailLength' => ['gravatar_email', 'string', 'max' => 255],
             'locationLength' => ['location', 'string', 'max' => 255],
@@ -102,6 +104,7 @@ class Profile extends ActiveRecord
     {
         return [
             'name' => Yii::t('usuario', 'Name'),
+            'surname' => Yii::t('usuario', 'Surname'),
             'public_email' => Yii::t('usuario', 'Email (public)'),
             'gravatar_email' => Yii::t('usuario', 'Gravatar email'),
             'location' => Yii::t('usuario', 'Location'),

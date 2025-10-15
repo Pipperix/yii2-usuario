@@ -26,7 +26,7 @@ use yii\widgets\ActiveForm;
             </div>
             <div class="panel-footer">
                 <?= Html::submitButton(Yii::t('usuario', 'Submit'), ['class' => 'btn btn-success']) ?>
-                <p class="pull-right small"><?= Html::a(Yii::t('usuario', 'Account details'), ['/user/settings']) ?></p>
+                <p class="pull-right small"><?= Html::a(Yii::t('usuario', 'Account details'), ['/user/profile']) ?></p>
             </div>
         </div>
         <?php ActiveForm::end(); ?>

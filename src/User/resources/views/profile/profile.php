@@ -31,23 +31,20 @@ $timezoneHelper = $model->make(TimezoneHelper::class);
 <?= $this->render('/shared/_alert', ['module' => Yii::$app->getModule('user')]) ?>
 
 <div class="row">
-    <div class="col-md-3">
+    <div class="col-12 col-md-4 col-lg-3">
         <?= $this->render('_menu') ?>
     </div>
-    <div class="col-md-9">
-        <div class="panel panel-default">
-            <div class="panel-heading">
-                <h3 class="panel-title"><?= Html::encode($this->title) ?></h3>
-            </div>
-            <div class="panel-body">
+    <div class="col-12 col-md-8 col-lg-9">
+        <div class="card">
+            <div class="card-body">
                 <?php $form = ActiveForm::begin(
                     [
                         'id' => $model->formName(),
-                        'options' => ['class' => 'form-horizontal'],
-                        'fieldConfig' => [
-                            'template' => "{label}\n<div class=\"col-lg-9\">{input}</div>\n<div class=\"col-sm-offset-3 col-lg-9\">{error}\n{hint}</div>",
-                            'labelOptions' => ['class' => 'col-lg-3 control-label'],
-                        ],
+                        // 'options' => ['class' => 'form-horizontal'],
+                        // 'fieldConfig' => [
+                        //     'template' => "{label}\n<div class=\"col-lg-9\">{input}</div>\n<div class=\"col-sm-offset-3 col-lg-9\">{error}\n{hint}</div>",
+                        //     'labelOptions' => ['class' => 'col-lg-3 control-label'],
+                        // ],
                         'enableAjaxValidation' => true,
                         'enableClientValidation' => false,
                         'validateOnBlur' => false,
@@ -55,6 +52,8 @@ $timezoneHelper = $model->make(TimezoneHelper::class);
                 ); ?>
 
                 <?= $form->field($model, 'name') ?>
+
+                <?= $form->field($model, 'surname') ?>
 
                 <?= $form->field($model, 'public_email') ?>
 
@@ -78,8 +77,8 @@ $timezoneHelper = $model->make(TimezoneHelper::class);
 
                 <?= $form->field($model, 'bio')->textarea() ?>
 
-                <div class="form-group">
-                    <div class="col-lg-offset-3 col-lg-9">
+                <div class="form-group d-flex justify-content-center">
+                    <div class="w-75">
                         <?= Html::submitButton(Yii::t('usuario', 'Save'), ['class' => 'btn btn-block btn-success']) ?>
                         <br>
                     </div>

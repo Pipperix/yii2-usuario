@@ -28,7 +28,7 @@ $this->params['breadcrumbs'][] = $this->title;
 
 <div class="row">
     <div class="col-md-3">
-        <?= $this->render('/settings/_menu') ?>
+        <?= $this->render('/profile/_menu') ?>
     </div>
     <div class="col-md-9">
         <div class="panel panel-default">

@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use dosamigos\selectize\SelectizeDropDownList;
+use pcrt\widgets\select2\Select2;
 use yii\helpers\ArrayHelper;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
@@ -26,6 +26,7 @@ use yii\widgets\ActiveForm;
     [
         'enableClientValidation' => false,
         'enableAjaxValidation' => true,
+        'options' => ['class' => 'p-3'],
     ]
 ) ?>
 
@@ -33,24 +34,29 @@ use yii\widgets\ActiveForm;
 
 <?= $form->field($model, 'description') ?>
 
-<?= $form->field($model, 'rule')->widget(SelectizeDropDownList::class, [
+<?= $form->field($model, 'rule')->widget(Select2::class, [
     'items' => ArrayHelper::map(Yii::$app->getAuthManager()->getRules(), 'name', 'name'),
     'options' => [
-        'prompt' => Yii::t('usuario', 'Select rule...'),
-    ]
+        'placeholder' => Yii::t('usuario', 'Select rule...'),
+        'multiple' => false,
+    ],
+    'clientOptions' => [
+        'allowClear' => true,
+        'width' => '100%',
+    ],
 ]) ?>
 
-
-<?= $form->field($model, 'children')->widget(
-    SelectizeDropDownList::class,
-    [
-        'items' => $unassignedItems,
-        'options' => [
-            'id' => 'children',
-            'multiple' => true,
-        ],
-    ]
-) ?>
+<?= $form->field($model, 'children')->widget(Select2::class, [
+    'items' => $unassignedItems,
+    'options' => [
+        'placeholder' => Yii::t('usuario', 'Select children...'),
+        'multiple' => true
+    ],
+    'clientOptions' => [
+        'allowClear' => true,
+        'width' => '100%',
+    ],
+]) ?>
 
 <?= Html::submitButton(Yii::t('usuario', 'Save'), ['class' => 'btn btn-success btn-block']) ?>
 
