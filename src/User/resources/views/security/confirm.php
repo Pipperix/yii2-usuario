@@ -9,14 +9,14 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Widget\ConnectWidget;
+use pcrt\User\Widget\ConnectWidget;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
 
 /**
  * @var yii\web\View            $this
- * @var \Da\User\Form\LoginForm $model
- * @var \Da\User\Module         $module
+ * @var \pcrt\User\Form\LoginForm $model
+ * @var \pcrt\User\Module         $module
  */
 
 $this->title = Yii::t('usuario', 'Sign in');

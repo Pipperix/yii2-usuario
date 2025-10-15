@@ -9,27 +9,27 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller;
+namespace pcrt\User\Controller;
 
-use Da\User\Event\FormEvent;
-use Da\User\Event\SocialNetworkConnectEvent;
-use Da\User\Event\UserEvent;
-use Da\User\Factory\MailFactory;
-use Da\User\Form\RegistrationForm;
-use Da\User\Form\ResendForm;
-use Da\User\Helper\SecurityHelper;
-use Da\User\Model\SocialNetworkAccount;
-use Da\User\Model\User;
-use Da\User\Query\SocialNetworkAccountQuery;
-use Da\User\Query\UserQuery;
-use Da\User\Service\AccountConfirmationService;
-use Da\User\Service\ResendConfirmationService;
-use Da\User\Service\UserConfirmationService;
-use Da\User\Service\UserCreateService;
-use Da\User\Service\UserRegisterService;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
-use Da\User\Validator\AjaxRequestModelValidator;
+use pcrt\User\Event\FormEvent;
+use pcrt\User\Event\SocialNetworkConnectEvent;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Form\RegistrationForm;
+use pcrt\User\Form\ResendForm;
+use pcrt\User\Helper\SecurityHelper;
+use pcrt\User\Model\SocialNetworkAccount;
+use pcrt\User\Model\User;
+use pcrt\User\Query\SocialNetworkAccountQuery;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Service\AccountConfirmationService;
+use pcrt\User\Service\ResendConfirmationService;
+use pcrt\User\Service\UserConfirmationService;
+use pcrt\User\Service\UserCreateService;
+use pcrt\User\Service\UserRegisterService;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
+use pcrt\User\Validator\AjaxRequestModelValidator;
 use Yii;
 use yii\base\Module;
 use yii\filters\AccessControl;

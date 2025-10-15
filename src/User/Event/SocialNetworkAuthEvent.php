@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Event;
+namespace pcrt\User\Event;
 
-use Da\User\Model\SocialNetworkAccount;
+use pcrt\User\Model\SocialNetworkAccount;
 use yii\authclient\ClientInterface;
 use yii\base\Event;
 

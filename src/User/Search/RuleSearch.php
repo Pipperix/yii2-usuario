@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Search;
+namespace pcrt\User\Search;
 
-use Da\User\Model\Rule;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Model\Rule;
+use pcrt\User\Traits\ContainerAwareTrait;
 use yii\base\InvalidConfigException;
 use yii\base\InvalidParamException;
 use yii\base\Model;

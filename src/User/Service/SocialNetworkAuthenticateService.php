@@ -9,17 +9,17 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\AuthClientInterface;
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Controller\SecurityController;
-use Da\User\Event\SocialNetworkAuthEvent;
-use Da\User\Model\SocialNetworkAccount;
-use Da\User\Model\User;
-use Da\User\Query\SocialNetworkAccountQuery;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Contracts\AuthClientInterface;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Controller\SecurityController;
+use pcrt\User\Event\SocialNetworkAuthEvent;
+use pcrt\User\Model\SocialNetworkAccount;
+use pcrt\User\Model\User;
+use pcrt\User\Query\SocialNetworkAccountQuery;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\authclient\AuthAction;
 use yii\helpers\Url;

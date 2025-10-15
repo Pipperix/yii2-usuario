@@ -4,8 +4,8 @@
  * @var Codeception\Scenario
  */
 
-use Da\User\Model\Token;
-use Da\User\Model\User;
+use pcrt\User\Model\Token;
+use pcrt\User\Model\User;
 use tests\_fixtures\TokenFixture;
 use tests\_fixtures\UserFixture;
 use yii\helpers\Html;

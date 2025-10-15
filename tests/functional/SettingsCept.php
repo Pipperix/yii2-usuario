@@ -4,8 +4,8 @@
  * @var Codeception\Scenario
  */
 
-use Da\User\Model\Token;
-use Da\User\Model\User;
+use pcrt\User\Model\Token;
+use pcrt\User\Model\User;
 use tests\_fixtures\ProfileFixture;
 use tests\_fixtures\UserFixture;
 use yii\helpers\Html;
@@ -51,7 +51,7 @@ $I->see('Invalid login or password');
 
 $I->amGoingTo('log in using new email address after clicking the confirmation link');
 
-$emailChangeService = Yii::createObject(\Da\User\Service\EmailChangeService::class, [$token->code, $user]);
+$emailChangeService = Yii::createObject(\pcrt\User\Service\EmailChangeService::class, [$token->code, $user]);
 $emailChangeService->run();
 
 $I->fillField('#loginform-login', 'new_user@example.com');

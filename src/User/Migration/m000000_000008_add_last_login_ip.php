@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Migration;
+namespace pcrt\User\Migration;
 
 use yii\db\Migration;
 

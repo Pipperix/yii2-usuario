@@ -1,11 +1,11 @@
 <?php
 
-namespace Da\User\Traits;
+namespace pcrt\User\Traits;
 
 trait AuthClientUserIdTrait
 {
     /**
-     * @see \Da\User\Contracts\AuthClientInterface::getUserId()
+     * @see \pcrt\User\Contracts\AuthClientInterface::getUserId()
      */
     public function getUserId()
     {

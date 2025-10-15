@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Migration;
+namespace pcrt\User\Migration;
 
-use Da\User\Helper\MigrationHelper;
+use pcrt\User\Helper\MigrationHelper;
 use yii\db\Migration;
 
 class m000000_000002_create_profile_table extends Migration

@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Query;
+namespace pcrt\User\Query;
 
-use Da\User\Model\Token;
+use pcrt\User\Model\Token;
 use yii\db\ActiveQuery;
 
 class TokenQuery extends ActiveQuery

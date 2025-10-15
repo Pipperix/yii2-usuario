@@ -12,11 +12,11 @@
 use yii\helpers\Html;
 use yii\grid\GridView;
 use yii\widgets\Pjax;
-use Da\User\Model\SessionHistory;
-use Da\User\Search\SessionHistorySearch;
+use pcrt\User\Model\SessionHistory;
+use pcrt\User\Search\SessionHistorySearch;
 use yii\web\View;
 use yii\data\ActiveDataProvider;
-use Da\User\Widget\SessionStatusWidget;
+use pcrt\User\Widget\SessionStatusWidget;
 
 /**
  * @var View $this

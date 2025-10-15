@@ -1,6 +1,6 @@
 <?php
 
-use Da\User\Model\Token;
+use pcrt\User\Model\Token;
 
 $time = time();
 

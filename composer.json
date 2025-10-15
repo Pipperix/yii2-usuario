@@ -70,12 +70,12 @@
     },
     "autoload": {
         "psr-4": {
-            "Da\\User\\": "./src/User"
+            "pcrt\\User\\": "./src/User"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Da\\User\\": "./src/User"
+            "pcrt\\User\\": "./src/User"
         }
     },
     "config": {
@@ -97,7 +97,7 @@
         "dektrium/yii2-user": "*"
     },
     "extra": {
-        "bootstrap": "Da\\User\\Bootstrap"
+        "bootstrap": "pcrt\\User\\Bootstrap"
     },
     "repositories": [
         {

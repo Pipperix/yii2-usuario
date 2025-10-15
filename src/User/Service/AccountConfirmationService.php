@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Model\Token;
-use Da\User\Model\User;
-use Da\User\Query\TokenQuery;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Model\Token;
+use pcrt\User\Model\User;
+use pcrt\User\Query\TokenQuery;
 
 class AccountConfirmationService implements ServiceInterface
 {

@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Command;
+namespace pcrt\User\Command;
 
-use Da\User\Factory\MailFactory;
-use Da\User\Model\User;
-use Da\User\Service\UserCreateService;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Model\User;
+use pcrt\User\Service\UserCreateService;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\console\Controller;
 use yii\helpers\Console;

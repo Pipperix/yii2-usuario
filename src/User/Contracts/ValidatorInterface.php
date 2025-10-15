@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Contracts;
+namespace pcrt\User\Contracts;
 
 interface ValidatorInterface
 {

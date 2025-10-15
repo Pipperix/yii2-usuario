@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Model\Assignment;
-use Da\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Model\Assignment;
+use pcrt\User\Traits\AuthManagerAwareTrait;
 
 class UpdateAuthAssignmentsService implements ServiceInterface
 {

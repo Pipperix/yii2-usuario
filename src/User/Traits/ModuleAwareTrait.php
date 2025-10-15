@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Traits;
+namespace pcrt\User\Traits;
 
-use Da\User\Module;
+use pcrt\User\Module;
 use Yii;
 
 /**

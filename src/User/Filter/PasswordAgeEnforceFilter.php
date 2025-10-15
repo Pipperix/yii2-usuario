@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Filter;
+namespace pcrt\User\Filter;
 
-use Da\User\Model\User;
-use Da\User\Module;
+use pcrt\User\Model\User;
+use pcrt\User\Module;
 use Yii;
 use yii\base\ActionFilter;
 

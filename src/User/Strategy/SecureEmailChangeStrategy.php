@@ -9,14 +9,14 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Strategy;
+namespace pcrt\User\Strategy;
 
-use Da\User\Contracts\MailChangeStrategyInterface;
-use Da\User\Factory\MailFactory;
-use Da\User\Factory\TokenFactory;
-use Da\User\Form\SettingsForm;
-use Da\User\Model\User;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Contracts\MailChangeStrategyInterface;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Factory\TokenFactory;
+use pcrt\User\Form\SettingsForm;
+use pcrt\User\Model\User;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 
 class SecureEmailChangeStrategy implements MailChangeStrategyInterface

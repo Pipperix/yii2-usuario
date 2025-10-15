@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Validator\RbacRuleNameValidator;
-use Da\User\Validator\RbacRuleValidator;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Validator\RbacRuleNameValidator;
+use pcrt\User\Validator\RbacRuleValidator;
 use Yii;
 use yii\base\Model;
 

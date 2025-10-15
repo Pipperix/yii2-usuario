@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Command;
+namespace pcrt\User\Command;
 
-use Da\User\Query\UserQuery;
-use Da\User\Service\UserConfirmationService;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Service\UserConfirmationService;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\base\Module;
 use yii\console\Controller;

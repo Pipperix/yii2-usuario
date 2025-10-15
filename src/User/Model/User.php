@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Helper\SecurityHelper;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Helper\SecurityHelper;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\base\Exception;
 use yii\base\InvalidConfigException;

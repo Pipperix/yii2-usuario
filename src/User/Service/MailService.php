@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\mail\BaseMailer;
 use yii\mail\MailerInterface;

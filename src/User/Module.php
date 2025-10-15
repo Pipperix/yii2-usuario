@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User;
+namespace pcrt\User;
 
-use Da\User\Contracts\MailChangeStrategyInterface;
-use Da\User\Controller\ProfileController;
-use Da\User\Filter\AccessRuleFilter;
+use pcrt\User\Contracts\MailChangeStrategyInterface;
+use pcrt\User\Controller\ProfileController;
+use pcrt\User\Filter\AccessRuleFilter;
 use Yii;
 use yii\base\Module as BaseModule;
 use yii\helpers\Html;
@@ -207,11 +207,11 @@ class Module extends BaseModule
     /**
      * @var string Web controller namespace
      */
-    public $controllerNamespace = 'Da\User\Controller';
+    public $controllerNamespace = 'pcrt\User\Controller';
     /**
      * @var string Console controller namespace
      */
-    public $consoleControllerNamespace = 'Da\User\Command';
+    public $consoleControllerNamespace = 'pcrt\User\Command';
     /**
      * @var array the class map. How the container should load specific classes
      * @see Bootstrap::buildClassMap() for more details
@@ -232,7 +232,7 @@ class Module extends BaseModule
     /**
      * @var string
      */
-    public $viewPath = '@Da/User/resources/views';
+    public $viewPath = '@pcrt/User/resources/views';
     /**
      * @var string the session key name to impersonate users. Please, modify it for security reasons!
      */

@@ -10,8 +10,8 @@
  */
 
 /** @var yii\web\View $this */
-/** @var Da\User\Model\User $user */
-/** @var \Da\User\Module $module */
+/** @var pcrt\User\Model\User $user */
+/** @var \pcrt\User\Module $module */
 
 ?>
 

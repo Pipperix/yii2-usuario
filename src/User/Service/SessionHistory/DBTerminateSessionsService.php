@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service\SessionHistory;
+namespace pcrt\User\Service\SessionHistory;
 
 use yii\web\DbSession;
 

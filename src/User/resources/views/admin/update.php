@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Model\User;
+use pcrt\User\Model\User;
 use yii\bootstrap4\Nav;
 use yii\helpers\Html;
 use yii\web\View;
-use Da\User\Module as UserModule;
+use pcrt\User\Module as UserModule;
 
 /**
  * @var View   $this

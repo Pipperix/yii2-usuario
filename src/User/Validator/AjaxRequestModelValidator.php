@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Validator;
+namespace pcrt\User\Validator;
 
-use Da\User\Contracts\ValidatorInterface;
+use pcrt\User\Contracts\ValidatorInterface;
 use Yii;
 use yii\base\Model;
 use yii\bootstrap\ActiveForm;

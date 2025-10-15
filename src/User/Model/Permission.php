@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
 use yii\rbac\Item;
 

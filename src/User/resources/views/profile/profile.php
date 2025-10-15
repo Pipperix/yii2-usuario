@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Helper\TimezoneHelper;
+use pcrt\User\Helper\TimezoneHelper;
 use yii\helpers\ArrayHelper;
 use yii\helpers\Html;
 use yii\widgets\ActiveForm;
@@ -17,7 +17,7 @@ use yii\widgets\ActiveForm;
 /**
  * @var yii\web\View           $this
  * @var yii\widgets\ActiveForm $form
- * @var \Da\User\Model\Profile $model
+ * @var \pcrt\User\Model\Profile $model
  * @var TimezoneHelper         $timezoneHelper
  */
 

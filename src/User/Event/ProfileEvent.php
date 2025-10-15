@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Event;
+namespace pcrt\User\Event;
 
-use Da\User\Model\Profile;
+use pcrt\User\Model\Profile;
 use yii\base\Event;
 
 /**

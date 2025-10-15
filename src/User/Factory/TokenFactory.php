@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Factory;
+namespace pcrt\User\Factory;
 
-use Da\User\Model\Token;
+use pcrt\User\Model\Token;
 use Yii;
 use yii\base\InvalidConfigException;
 

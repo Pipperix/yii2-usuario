@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Widget;
+namespace pcrt\User\Widget;
 
-use Da\User\Model\Assignment;
-use Da\User\Service\UpdateAuthAssignmentsService;
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Model\Assignment;
+use pcrt\User\Service\UpdateAuthAssignmentsService;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\base\InvalidConfigException;
 use yii\base\InvalidParamException;

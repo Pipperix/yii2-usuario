@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Command;
+namespace pcrt\User\Command;
 
-use Da\User\Query\UserQuery;
+use pcrt\User\Query\UserQuery;
 use Throwable;
 use Yii;
 use yii\base\Module;

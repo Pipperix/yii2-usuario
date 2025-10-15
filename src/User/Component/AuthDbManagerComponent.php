@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Component;
+namespace pcrt\User\Component;
 
-use Da\User\Contracts\AuthManagerInterface;
+use pcrt\User\Contracts\AuthManagerInterface;
 use yii\base\InvalidArgumentException;
 use yii\db\Expression;
 use yii\db\Query;

@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Traits;
+namespace pcrt\User\Traits;
 
-use Da\User\Event\MailEvent;
-use Da\User\Model\User;
-use Da\User\Service\MailService;
+use pcrt\User\Event\MailEvent;
+use pcrt\User\Model\User;
+use pcrt\User\Service\MailService;
 use Exception;
 use Yii;
 use yii\base\InvalidConfigException;

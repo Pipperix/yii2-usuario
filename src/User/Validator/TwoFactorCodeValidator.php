@@ -9,14 +9,14 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Validator;
+namespace pcrt\User\Validator;
 
-use Da\TwoFA\Exception\InvalidSecretKeyException;
-use Da\TwoFA\Manager;
-use Da\User\Contracts\ValidatorInterface;
-use Da\User\Model\User;
-use Da\User\Service\TwoFactorQrCodeUriGeneratorService;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\TwoFA\Exception\InvalidSecretKeyException;
+use pcrt\TwoFA\Manager;
+use pcrt\User\Contracts\ValidatorInterface;
+use pcrt\User\Model\User;
+use pcrt\User\Service\TwoFactorQrCodeUriGeneratorService;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 
 class TwoFactorCodeValidator implements ValidatorInterface

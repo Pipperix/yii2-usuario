@@ -11,10 +11,10 @@
 
 /**
  * @var yii\web\View $this
- * @var \Da\User\Model\Role $model
+ * @var \pcrt\User\Model\Role $model
  */
 
-use Da\User\Helper\AuthHelper;
+use pcrt\User\Helper\AuthHelper;
 use pcrt\widgets\select2\Select2;
 use yii\helpers\ArrayHelper;
 use yii\helpers\Html;

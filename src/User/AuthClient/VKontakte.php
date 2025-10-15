@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\AuthClient;
+namespace pcrt\User\AuthClient;
 
-use Da\User\Contracts\AuthClientInterface;
-use Da\User\Traits\AuthClientUserIdTrait;
+use pcrt\User\Contracts\AuthClientInterface;
+use pcrt\User\Traits\AuthClientUserIdTrait;
 use Yii;
 use yii\authclient\clients\VKontakte as BaseVKontakte;
 

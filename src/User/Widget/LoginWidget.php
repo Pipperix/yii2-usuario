@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Widget;
+namespace pcrt\User\Widget;
 
-use Da\User\Form\LoginForm;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Form\LoginForm;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\base\Widget;
 

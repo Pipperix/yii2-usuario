@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Model\Rule;
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Model\Rule;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Exception;
 
 class AuthRuleEditionService implements ServiceInterface

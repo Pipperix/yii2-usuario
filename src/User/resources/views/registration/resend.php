@@ -14,7 +14,7 @@ use yii\widgets\ActiveForm;
 
 /**
  * @var yii\web\View             $this
- * @var \Da\User\Form\ResendForm $model
+ * @var \pcrt\User\Form\ResendForm $model
  */
 
 $this->title = Yii::t('usuario', 'Request new confirmation message');

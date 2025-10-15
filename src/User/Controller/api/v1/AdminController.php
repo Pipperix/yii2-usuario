@@ -9,20 +9,20 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller\api\v1;
+namespace pcrt\User\Controller\api\v1;
 
-use Da\User\Event\UserEvent;
-use Da\User\Factory\MailFactory;
-use Da\User\Model\Assignment;
-use Da\User\Model\Profile;
-use Da\User\Model\User;
-use Da\User\Query\UserQuery;
-use Da\User\Service\PasswordExpireService;
-use Da\User\Service\PasswordRecoveryService;
-use Da\User\Service\UserBlockService;
-use Da\User\Service\UserConfirmationService;
-use Da\User\Service\UserCreateService;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Model\Assignment;
+use pcrt\User\Model\Profile;
+use pcrt\User\Model\User;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Service\PasswordExpireService;
+use pcrt\User\Service\PasswordRecoveryService;
+use pcrt\User\Service\UserBlockService;
+use pcrt\User\Service\UserConfirmationService;
+use pcrt\User\Service\UserCreateService;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\base\Module;
 use yii\db\ActiveRecord;
@@ -35,7 +35,7 @@ use yii\web\ServerErrorHttpException;
 
 /**
  * Controller that provides REST APIs to manage users.
- * This controller is equivalent to `Da\User\Controller\AdminController`.
+ * This controller is equivalent to `pcrt\User\Controller\AdminController`.
  *
  * TODO:
  * - `Info` and `SwitchIdentity` actions were not developed yet.
@@ -48,7 +48,7 @@ class AdminController extends ActiveController
     /**
      * {@inheritdoc}
      */
-    public $modelClass = 'Da\User\Model\User';
+    public $modelClass = 'pcrt\User\Model\User';
 
     /**
      * {@inheritdoc}

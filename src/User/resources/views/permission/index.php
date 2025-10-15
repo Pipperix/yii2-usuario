@@ -12,8 +12,8 @@
 /**
  * @var \yii\data\ActiveDataProvider $dataProvider
  * @var yii\web\View $this
- * @var \Da\User\Search\PermissionSearch $searchModel
- * @var \Da\User\Module $module
+ * @var \pcrt\User\Search\PermissionSearch $searchModel
+ * @var \pcrt\User\Module $module
  */
 use yii\grid\ActionColumn;
 use yii\grid\GridView;

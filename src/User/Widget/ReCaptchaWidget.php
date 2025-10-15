@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Widget;
+namespace pcrt\User\Widget;
 
 use Yii;
 use yii\base\InvalidConfigException;

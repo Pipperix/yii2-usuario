@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Validator;
+namespace pcrt\User\Validator;
 
-use Da\TwoFA\Exception\InvalidSecretKeyException;
-use Da\User\Model\User;
-use Da\User\Service\TwoFactorSmsCodeGeneratorService;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\TwoFA\Exception\InvalidSecretKeyException;
+use pcrt\User\Model\User;
+use pcrt\User\Service\TwoFactorSmsCodeGeneratorService;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\helpers\ArrayHelper;
 

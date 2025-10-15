@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Module;
-use Da\User\Query\SessionHistoryQuery;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Module;
+use pcrt\User\Query\SessionHistoryQuery;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\behaviors\TimestampBehavior;
 use yii\db\ActiveQuery;

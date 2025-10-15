@@ -9,21 +9,21 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller;
+namespace pcrt\User\Controller;
 
-use Da\User\Event\FormEvent;
-use Da\User\Event\ResetPasswordEvent;
-use Da\User\Factory\MailFactory;
-use Da\User\Form\RecoveryForm;
-use Da\User\Model\Token;
-use Da\User\Module;
-use Da\User\Query\TokenQuery;
-use Da\User\Query\UserQuery;
-use Da\User\Service\PasswordRecoveryService;
-use Da\User\Service\ResetPasswordService;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
-use Da\User\Validator\AjaxRequestModelValidator;
+use pcrt\User\Event\FormEvent;
+use pcrt\User\Event\ResetPasswordEvent;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Form\RecoveryForm;
+use pcrt\User\Model\Token;
+use pcrt\User\Module;
+use pcrt\User\Query\TokenQuery;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Service\PasswordRecoveryService;
+use pcrt\User\Service\ResetPasswordService;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
+use pcrt\User\Validator\AjaxRequestModelValidator;
 use Yii;
 use yii\base\InvalidConfigException;
 use yii\base\InvalidParamException;

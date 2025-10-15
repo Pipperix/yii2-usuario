@@ -9,15 +9,15 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller;
+namespace pcrt\User\Controller;
 
-use Da\User\Filter\AccessRuleFilter;
-use Da\User\Model\Rule;
-use Da\User\Search\RuleSearch;
-use Da\User\Service\AuthRuleEditionService;
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Validator\AjaxRequestModelValidator;
+use pcrt\User\Filter\AccessRuleFilter;
+use pcrt\User\Model\Rule;
+use pcrt\User\Search\RuleSearch;
+use pcrt\User\Service\AuthRuleEditionService;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Validator\AjaxRequestModelValidator;
 use Yii;
 use yii\filters\AccessControl;
 use yii\filters\VerbFilter;

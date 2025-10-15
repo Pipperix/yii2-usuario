@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Widget\SessionStatusWidget;
+use pcrt\User\Widget\SessionStatusWidget;
 use yii\helpers\Html;
 use yii\grid\GridView;
 use yii\widgets\Pjax;
-use Da\User\Model\SessionHistory;
-use Da\User\Search\SessionHistorySearch;
+use pcrt\User\Model\SessionHistory;
+use pcrt\User\Search\SessionHistorySearch;
 use yii\web\View;
 use yii\data\ActiveDataProvider;
 
@@ -22,8 +22,8 @@ use yii\data\ActiveDataProvider;
  * @var View $this
  * @var SessionHistorySearch $searchModel
  * @var ActiveDataProvider $dataProvider
- * @var \Da\User\Model\User $user
- * @var \Da\User\Module $module
+ * @var \pcrt\User\Model\User $user
+ * @var \pcrt\User\Module $module
  */
 ?>
 

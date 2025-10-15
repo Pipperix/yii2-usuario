@@ -9,13 +9,13 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Factory\AuthItemFactory;
-use Da\User\Model\AbstractAuthItem;
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Factory\AuthItemFactory;
+use pcrt\User\Model\AbstractAuthItem;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Exception;
 
 class AuthItemEditionService implements ServiceInterface

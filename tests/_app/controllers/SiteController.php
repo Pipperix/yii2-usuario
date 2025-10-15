@@ -2,7 +2,7 @@
 
 namespace app\controllers;
 
-use Da\User\Filter\AccessRuleFilter;
+use pcrt\User\Filter\AccessRuleFilter;
 use yii\filters\AccessControl;
 use yii\web\Controller;
 

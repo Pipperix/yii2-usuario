@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller;
+namespace pcrt\User\Controller;
 
-use Da\User\Model\Permission;
-use Da\User\Search\PermissionSearch;
+use pcrt\User\Model\Permission;
+use pcrt\User\Search\PermissionSearch;
 use yii\web\NotFoundHttpException;
 
 class PermissionController extends AbstractAuthItemController

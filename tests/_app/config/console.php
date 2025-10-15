@@ -4,7 +4,7 @@ return [
     'id' => 'yii2-test-console',
     'basePath' => dirname(__DIR__),
     'aliases' => [
-        '@Da/User' => dirname(dirname(dirname(__DIR__))) . '/src/User',
+        '@pcrt/User' => dirname(dirname(dirname(__DIR__))) . '/src/User',
         '@tests' => dirname(dirname(__DIR__)),
         '@bower' => '@vendor/bower-asset',
         '@npm'   => '@vendor/npm-asset',
@@ -14,7 +14,7 @@ return [
         'cache' => null,
         'db' => require __DIR__ . '/db.php',
         'authManager' => [
-            'class' => Da\User\Component\AuthDbManagerComponent::class,
+            'class' => pcrt\User\Component\AuthDbManagerComponent::class,
         ],
         'i18n' => [
             'translations' => [
@@ -34,7 +34,7 @@ return [
             'class' => yii\console\controllers\MigrateController::class,
             'migrationPath' => null,
             'migrationNamespaces' => [
-                'Da\User\Migration',
+                'pcrt\User\Migration',
             ],
         ],
     ],

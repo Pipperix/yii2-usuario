@@ -1,8 +1,8 @@
 <?php
 
-namespace Da\User\AuthClient;
+namespace pcrt\User\AuthClient;
 
-use Da\User\Contracts\AuthClientInterface;
+use pcrt\User\Contracts\AuthClientInterface;
 use yii\authclient\OpenIdConnect;
 
 /**

@@ -14,9 +14,9 @@ use yii\widgets\ActiveForm;
 
 /**
  * @var yii\web\View                   $this
- * @var \Da\User\Form\RegistrationForm $model
- * @var \Da\User\Model\User            $user
- * @var \Da\User\Module                $module
+ * @var \pcrt\User\Form\RegistrationForm $model
+ * @var \pcrt\User\Model\User            $user
+ * @var \pcrt\User\Module                $module
  */
 
 $this->title = Yii::t('usuario', 'Sign up');

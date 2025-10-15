@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service\SessionHistory;
+namespace pcrt\User\Service\SessionHistory;
 
-use Da\User\Model\SessionHistory;
-use Da\User\Query\SessionHistoryCondition;
-use Da\User\Query\SessionHistoryQuery;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Model\SessionHistory;
+use pcrt\User\Query\SessionHistoryCondition;
+use pcrt\User\Query\SessionHistoryQuery;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\base\InvalidArgumentException as BaseInvalidArgumentException;
 use yii\db\Exception;

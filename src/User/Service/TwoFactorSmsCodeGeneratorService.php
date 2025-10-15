@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\TwoFA\Manager;
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Factory\MailFactory;
-use Da\User\Model\User;
+use pcrt\TwoFA\Manager;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Model\User;
 use yetopen\smssender\SmsSenderInterface;
 use Yii;
 use yii\di\Instance;

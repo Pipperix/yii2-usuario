@@ -11,7 +11,7 @@
 
 use yii\bootstrap4\Alert;
 
-/** @var \Da\User\Module $module */
+/** @var \pcrt\User\Module $module */
 
 ?>
 

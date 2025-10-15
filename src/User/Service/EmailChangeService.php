@@ -9,15 +9,15 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\MailChangeStrategyInterface;
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Model\Token;
-use Da\User\Model\User;
-use Da\User\Query\TokenQuery;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Contracts\MailChangeStrategyInterface;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Model\Token;
+use pcrt\User\Model\User;
+use pcrt\User\Query\TokenQuery;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 
 class EmailChangeService implements ServiceInterface

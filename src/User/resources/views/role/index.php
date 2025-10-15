@@ -15,9 +15,9 @@ use yii\helpers\Url;
 
 /**
  * @var \yii\data\DataProviderInterface $dataProvider
- * @var \Da\User\Search\RoleSearch $searchModel
+ * @var \pcrt\User\Search\RoleSearch $searchModel
  * @var yii\web\View $this
- * @var \Da\User\Module $module
+ * @var \pcrt\User\Module $module
  */
 
 $this->title = Yii::t('usuario', 'Roles');

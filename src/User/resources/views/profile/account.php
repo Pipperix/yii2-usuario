@@ -17,13 +17,13 @@ use dmstr\widgets\Alert;
 /**
  * @var yii\web\View               $this
  * @var yii\widgets\ActiveForm     $form
- * @var \Da\User\Form\SettingsForm $model
+ * @var \pcrt\User\Form\SettingsForm $model
  */
 
 $this->title = Yii::t('usuario', 'Account settings');
 $this->params['breadcrumbs'][] = $this->title;
 
-/** @var \Da\User\Module $module */
+/** @var \pcrt\User\Module $module */
 $module = Yii::$app->getModule('user');
 ?>
 <div class="clearfix"></div>

@@ -16,7 +16,7 @@ use yii\widgets\ActiveForm;
 
 /** @var \yii\web\View $this */
 /** @var string[] $availableItems */
-/** @var Da\User\Model\Assignment $model */
+/** @var pcrt\User\Model\Assignment $model */
 
 
 ?>

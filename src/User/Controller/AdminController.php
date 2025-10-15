@@ -9,26 +9,26 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Controller;
+namespace pcrt\User\Controller;
 
-use Da\User\Event\UserEvent;
-use Da\User\Factory\MailFactory;
-use Da\User\Filter\AccessRuleFilter;
-use Da\User\Model\Profile;
-use Da\User\Model\User;
-use Da\User\Query\UserQuery;
-use Da\User\Search\SessionHistorySearch;
-use Da\User\Search\UserSearch;
-use Da\User\Service\PasswordExpireService;
-use Da\User\Service\PasswordRecoveryService;
-use Da\User\Service\SessionHistory\TerminateUserSessionsService;
-use Da\User\Service\SwitchIdentityService;
-use Da\User\Service\UserBlockService;
-use Da\User\Service\UserConfirmationService;
-use Da\User\Service\UserCreateService;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
-use Da\User\Validator\AjaxRequestModelValidator;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Factory\MailFactory;
+use pcrt\User\Filter\AccessRuleFilter;
+use pcrt\User\Model\Profile;
+use pcrt\User\Model\User;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Search\SessionHistorySearch;
+use pcrt\User\Search\UserSearch;
+use pcrt\User\Service\PasswordExpireService;
+use pcrt\User\Service\PasswordRecoveryService;
+use pcrt\User\Service\SessionHistory\TerminateUserSessionsService;
+use pcrt\User\Service\SwitchIdentityService;
+use pcrt\User\Service\UserBlockService;
+use pcrt\User\Service\UserConfirmationService;
+use pcrt\User\Service\UserCreateService;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
+use pcrt\User\Validator\AjaxRequestModelValidator;
 use Yii;
 use yii\base\Module;
 use yii\db\ActiveRecord;

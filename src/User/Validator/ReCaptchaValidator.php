@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Validator;
+namespace pcrt\User\Validator;
 
-use Da\User\Component\ReCaptchaComponent;
+use pcrt\User\Component\ReCaptchaComponent;
 use Yii;
 use yii\base\InvalidConfigException;
 use yii\validators\Validator;

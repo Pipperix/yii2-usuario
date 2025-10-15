@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Helper\SecurityHelper;
-use Da\User\Model\User;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Helper\SecurityHelper;
+use pcrt\User\Model\User;
 
 class ResetPasswordService implements ServiceInterface
 {

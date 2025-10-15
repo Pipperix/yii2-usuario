@@ -12,7 +12,7 @@
 /** @var \yii\web\View $this */
 /** @var string $content */
 /** @var string $title */
-/** @var \Da\User\Module $module */
+/** @var \pcrt\User\Module $module */
 
 
 $this->title = $title;

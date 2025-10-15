@@ -9,14 +9,14 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Factory\TokenFactory;
-use Da\User\Model\User;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\MailAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Factory\TokenFactory;
+use pcrt\User\Model\User;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\MailAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Exception;
 use Yii;
 use yii\web\NotFoundHttpException;

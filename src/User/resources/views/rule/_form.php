@@ -2,7 +2,7 @@
 
 /**
  * @var yii\web\View $this
- * @var \Da\User\Model\Rule $model
+ * @var \pcrt\User\Model\Rule $model
  */
 
 use yii\helpers\Html;

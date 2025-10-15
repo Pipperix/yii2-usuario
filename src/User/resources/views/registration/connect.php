@@ -15,8 +15,8 @@ use yii\widgets\ActiveForm;
 /**
  * @var yii\web\View                        $this
  * @var yii\widgets\ActiveForm              $form
- * @var \Da\User\Model\User                 $model
- * @var \Da\User\Model\SocialNetworkAccount $account
+ * @var \pcrt\User\Model\User                 $model
+ * @var \pcrt\User\Model\SocialNetworkAccount $account
  */
 
 $this->title = Yii::t('usuario', 'Sign in');

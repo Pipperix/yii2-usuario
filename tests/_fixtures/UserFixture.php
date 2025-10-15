@@ -6,5 +6,5 @@ use yii\test\ActiveFixture;
 
 class UserFixture extends ActiveFixture
 {
-    public $modelClass = 'Da\User\Model\User';
+    public $modelClass = 'pcrt\User\Model\User';
 }

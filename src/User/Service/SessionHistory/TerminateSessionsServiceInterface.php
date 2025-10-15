@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service\SessionHistory;
+namespace pcrt\User\Service\SessionHistory;
 
-use Da\User\Contracts\ServiceInterface;
+use pcrt\User\Contracts\ServiceInterface;
 
 interface TerminateSessionsServiceInterface extends ServiceInterface
 {

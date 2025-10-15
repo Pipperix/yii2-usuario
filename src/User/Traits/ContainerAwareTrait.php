@@ -9,18 +9,18 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Traits;
+namespace pcrt\User\Traits;
 
-use Da\User\Helper\AuthHelper;
-use Da\User\Helper\ClassMapHelper;
+use pcrt\User\Helper\AuthHelper;
+use pcrt\User\Helper\ClassMapHelper;
 use Yii;
 use yii\base\InvalidConfigException;
 use yii\di\Container;
 
 /**
  * @property-read Container $di
- * @property-ready Da\User\Helper\AuthHelper $auth
- * @property-ready Da\User\Helper\ClassMapHelper $classMap
+ * @property-ready pcrt\User\Helper\AuthHelper $auth
+ * @property-ready pcrt\User\Helper\ClassMapHelper $classMap
  */
 trait ContainerAwareTrait
 {
@@ -50,7 +50,7 @@ trait ContainerAwareTrait
 
     /**
      * @throws InvalidConfigException
-     * @return \Da\User\Helper\AuthHelper|object
+     * @return \pcrt\User\Helper\AuthHelper|object
      *
      */
     public function getAuth()
@@ -60,7 +60,7 @@ trait ContainerAwareTrait
 
     /**
      * @throws InvalidConfigException
-     * @return \Da\User\Helper\ClassMapHelper|object
+     * @return \pcrt\User\Helper\ClassMapHelper|object
      *
      */
     public function getClassMap()

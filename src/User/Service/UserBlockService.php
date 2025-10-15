@@ -9,14 +9,14 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Controller\AdminController;
-use Da\User\Controller\api\v1\AdminController as AdminControllerRest;
-use Da\User\Event\UserEvent;
-use Da\User\Helper\SecurityHelper;
-use Da\User\Model\User;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Controller\AdminController;
+use pcrt\User\Controller\api\v1\AdminController as AdminControllerRest;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Helper\SecurityHelper;
+use pcrt\User\Model\User;
 use TypeError;
 
 class UserBlockService implements ServiceInterface

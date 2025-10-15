@@ -9,13 +9,13 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Factory;
+namespace pcrt\User\Factory;
 
-use Da\User\Contracts\MailChangeStrategyInterface;
-use Da\User\Form\SettingsForm;
-use Da\User\Strategy\DefaultEmailChangeStrategy;
-use Da\User\Strategy\InsecureEmailChangeStrategy;
-use Da\User\Strategy\SecureEmailChangeStrategy;
+use pcrt\User\Contracts\MailChangeStrategyInterface;
+use pcrt\User\Form\SettingsForm;
+use pcrt\User\Strategy\DefaultEmailChangeStrategy;
+use pcrt\User\Strategy\InsecureEmailChangeStrategy;
+use pcrt\User\Strategy\SecureEmailChangeStrategy;
 use Exception;
 use Yii;
 use yii\base\InvalidParamException;

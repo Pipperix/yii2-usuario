@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Factory\TokenFactory;
-use Da\User\Model\User;
-use Da\User\Traits\MailAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Factory\TokenFactory;
+use pcrt\User\Model\User;
+use pcrt\User\Traits\MailAwareTrait;
 
 class ResendConfirmationService implements ServiceInterface
 {

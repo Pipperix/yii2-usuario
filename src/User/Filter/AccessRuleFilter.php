@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Filter;
+namespace pcrt\User\Filter;
 
 use Closure;
-use Da\User\Model\User;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Model\User;
+use pcrt\User\Traits\ModuleAwareTrait;
 use Yii;
 use yii\filters\AccessRule;
 

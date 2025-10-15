@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Form;
+namespace pcrt\User\Form;
 
-use Da\User\Query\UserQuery;
+use pcrt\User\Query\UserQuery;
 use Yii;
 use yii\base\Model;
 

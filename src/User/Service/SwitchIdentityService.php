@@ -9,15 +9,15 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Controller\AdminController;
-use Da\User\Event\UserEvent;
-use Da\User\Model\User;
-use Da\User\Module;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Controller\AdminController;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Model\User;
+use pcrt\User\Module;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\web\ForbiddenHttpException;
 use yii\web\IdentityInterface;

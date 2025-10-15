@@ -9,13 +9,13 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\TwoFA\Manager;
-use Da\TwoFA\Service\QrCodeDataUriGeneratorService;
-use Da\TwoFA\Service\TOTPSecretKeyUriGeneratorService;
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Model\User;
+use pcrt\TwoFA\Manager;
+use pcrt\TwoFA\Service\QrCodeDataUriGeneratorService;
+use pcrt\TwoFA\Service\TOTPSecretKeyUriGeneratorService;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Model\User;
 use Yii;
 
 class TwoFactorQrCodeUriGeneratorService implements ServiceInterface

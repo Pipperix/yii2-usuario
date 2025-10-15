@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Component;
+namespace pcrt\User\Component;
 
 use Yii;
 use yii\base\Component;

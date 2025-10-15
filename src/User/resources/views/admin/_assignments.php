@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Widget\AssignmentsWidget;
+use pcrt\User\Widget\AssignmentsWidget;
 
 /** @var yii\web\View $this */
-/** @var Da\User\Model\User $user */
+/** @var pcrt\User\Model\User $user */
 /** @var string[] $params */
-/** @var \Da\User\Module $module */
+/** @var \pcrt\User\Module $module */
 
 ?>
 

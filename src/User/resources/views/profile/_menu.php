@@ -10,8 +10,8 @@
  */
 
 use yii\helpers\Html;
-use Da\User\Module as UserModule;
-use Da\User\Model\User;
+use pcrt\User\Module as UserModule;
+use pcrt\User\Model\User;
 use yii\bootstrap4\Nav;
 
 /** @var User $user */
@@ -25,14 +25,16 @@ $networksVisible = count(Yii::$app->authClientCollection->clients) > 0;
 <div class="card">
     <div class="card-header">
         <h3 class="card-title m-0">
-            <?= Html::img(
-                $user->profile->getAvatarUrl(48),
-                [
-                    'class' => 'rounded-lg',
-                    'alt' => $user->username,
-                ]
-            ) ?>
-            <?= $user->username ?>
+            <div class="d-flex flex-wrap align-items-center justify-content-center">
+                <?= Html::img(
+                    $user->profile->getAvatarUrl(36),
+                    [
+                        'class' => 'rounded-lg mr-2 mb-1',
+                        'alt' => $user->username,
+                    ]
+                ) ?>
+                <?= $user->username ?>
+            </div>
         </h3>
     </div>
     <div class="card-body">

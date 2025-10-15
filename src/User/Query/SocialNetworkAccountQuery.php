@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Query;
+namespace pcrt\User\Query;
 
-use Da\User\Contracts\AuthClientInterface;
+use pcrt\User\Contracts\AuthClientInterface;
 use yii\db\ActiveQuery;
 
 class SocialNetworkAccountQuery extends ActiveQuery

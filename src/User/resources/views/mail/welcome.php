@@ -13,9 +13,9 @@ use yii\helpers\Html;
 use yii\helpers\Url;
 
 /**
- * @var \Da\User\Module      $module
- * @var \Da\User\Model\User  $user
- * @var \Da\User\Model\Token $token
+ * @var \pcrt\User\Module      $module
+ * @var \pcrt\User\Model\User  $user
+ * @var \pcrt\User\Model\Token $token
  * @var bool                 $showPassword
  */
 

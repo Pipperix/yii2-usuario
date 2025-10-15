@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Search;
+namespace pcrt\User\Search;
 
-use Da\User\Model\User;
-use Da\User\Query\UserQuery;
-use Da\User\Traits\ContainerAwareTrait;
+use pcrt\User\Model\User;
+use pcrt\User\Query\UserQuery;
+use pcrt\User\Traits\ContainerAwareTrait;
 use Yii;
 use yii\base\InvalidParamException;
 use yii\base\Model;

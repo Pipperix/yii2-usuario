@@ -9,13 +9,13 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-use Da\User\Widget\ConnectWidget;
+use pcrt\User\Widget\ConnectWidget;
 use yii\helpers\Html;
 
 /**
  * @var yii\web\View           $this
  * @var yii\widgets\ActiveForm $form
- * @var \Da\User\Model\User    $user
+ * @var \pcrt\User\Model\User    $user
  */
 
 $this->title = Yii::t('usuario', 'Networks');

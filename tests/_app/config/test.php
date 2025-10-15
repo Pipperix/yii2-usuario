@@ -1,22 +1,22 @@
 <?php
 
-use Da\User\Filter\TwoFactorAuthenticationEnforceFilter;
+use pcrt\User\Filter\TwoFactorAuthenticationEnforceFilter;
 
 return [
     'id' => 'yii2-user-tests',
     'basePath' => dirname(__DIR__),
     'language' => 'en-US',
     'aliases' => [
-        '@Da/User' => dirname(dirname(dirname(__DIR__))) . '/src/User',
+        '@pcrt/User' => dirname(dirname(dirname(__DIR__))) . '/src/User',
         '@tests' => dirname(dirname(__DIR__)),
         '@vendor' => VENDOR_DIR,
         '@bower' => '@vendor/bower-asset',
         '@npm'   => '@vendor/npm-asset',
     ],
-    'bootstrap' => ['Da\User\Bootstrap'],
+    'bootstrap' => ['pcrt\User\Bootstrap'],
     'modules' => [
         'user' => [
-            'class' => 'Da\User\Module',
+            'class' => 'pcrt\User\Module',
             'administrators' => ['user'],
         ],
     ],

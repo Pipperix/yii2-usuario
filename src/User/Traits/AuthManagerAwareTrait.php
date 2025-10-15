@@ -9,9 +9,9 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Traits;
+namespace pcrt\User\Traits;
 
-use Da\User\Component\AuthDbManagerComponent;
+use pcrt\User\Component\AuthDbManagerComponent;
 use Yii;
 
 trait AuthManagerAwareTrait

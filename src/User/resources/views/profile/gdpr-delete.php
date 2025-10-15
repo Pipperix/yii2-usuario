@@ -11,7 +11,7 @@
 use yii\widgets\ActiveForm;
 use yii\helpers\Html;
 
-/** @var \Da\User\Form\GdprDeleteForm $model */
+/** @var \pcrt\User\Form\GdprDeleteForm $model */
 
 $this->title = Yii::t('usuario', 'Delete personal data');
 ?>

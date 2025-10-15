@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Traits\AuthManagerAwareTrait;
-use Da\User\Validator\RbacItemsValidator;
+use pcrt\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Validator\RbacItemsValidator;
 use Yii;
 use yii\base\InvalidConfigException;
 use yii\base\Model;

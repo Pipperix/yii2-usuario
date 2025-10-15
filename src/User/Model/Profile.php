@@ -9,13 +9,13 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Helper\GravatarHelper;
-use Da\User\Query\ProfileQuery;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
-use Da\User\Validator\TimeZoneValidator;
+use pcrt\User\Helper\GravatarHelper;
+use pcrt\User\Query\ProfileQuery;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
+use pcrt\User\Validator\TimeZoneValidator;
 use DateTime;
 use DateTimeZone;
 use Exception;

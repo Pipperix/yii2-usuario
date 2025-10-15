@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Model;
+namespace pcrt\User\Model;
 
-use Da\User\Helper\SecurityHelper;
-use Da\User\Query\TokenQuery;
-use Da\User\Traits\ContainerAwareTrait;
-use Da\User\Traits\ModuleAwareTrait;
+use pcrt\User\Helper\SecurityHelper;
+use pcrt\User\Query\TokenQuery;
+use pcrt\User\Traits\ContainerAwareTrait;
+use pcrt\User\Traits\ModuleAwareTrait;
 use RuntimeException;
 use yii\base\InvalidConfigException;
 use yii\base\InvalidParamException;

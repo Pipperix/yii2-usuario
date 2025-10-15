@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Factory;
+namespace pcrt\User\Factory;
 
 use Exception;
 use Yii;

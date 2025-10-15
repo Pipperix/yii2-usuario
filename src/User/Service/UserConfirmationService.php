@@ -9,12 +9,12 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Service;
+namespace pcrt\User\Service;
 
-use Da\User\Contracts\ServiceInterface;
-use Da\User\Event\UserEvent;
-use Da\User\Model\User;
-use Da\User\Traits\MailAwareTrait;
+use pcrt\User\Contracts\ServiceInterface;
+use pcrt\User\Event\UserEvent;
+use pcrt\User\Model\User;
+use pcrt\User\Traits\MailAwareTrait;
 
 class UserConfirmationService implements ServiceInterface
 {

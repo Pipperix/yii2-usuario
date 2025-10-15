@@ -9,10 +9,10 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Strategy;
+namespace pcrt\User\Strategy;
 
-use Da\User\Contracts\MailChangeStrategyInterface;
-use Da\User\Form\SettingsForm;
+use pcrt\User\Contracts\MailChangeStrategyInterface;
+use pcrt\User\Form\SettingsForm;
 
 class InsecureEmailChangeStrategy implements MailChangeStrategyInterface
 {

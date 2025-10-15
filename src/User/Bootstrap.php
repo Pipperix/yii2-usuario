@@ -9,16 +9,16 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User;
+namespace pcrt\User;
 
-use Da\User\Component\AuthDbManagerComponent;
-use Da\User\Contracts\AuthManagerInterface;
-use Da\User\Controller\SecurityController;
-use Da\User\Event\FormEvent;
-use Da\User\Helper\ClassMapHelper;
-use Da\User\Model\SessionHistory;
-use Da\User\Model\User;
-use Da\User\Search\SessionHistorySearch;
+use pcrt\User\Component\AuthDbManagerComponent;
+use pcrt\User\Contracts\AuthManagerInterface;
+use pcrt\User\Controller\SecurityController;
+use pcrt\User\Event\FormEvent;
+use pcrt\User\Helper\ClassMapHelper;
+use pcrt\User\Model\SessionHistory;
+use pcrt\User\Model\User;
+use pcrt\User\Search\SessionHistorySearch;
 use Yii;
 use yii\authclient\Collection;
 use yii\base\Application;
@@ -135,7 +135,7 @@ class Bootstrap implements BootstrapInterface
                 $modelClassMap[$class] = $model;
                 if (in_array($name, ['User', 'Profile', 'Token', 'SocialNetworkAccount', 'SessionHistory'])) {
                     $di->set(
-                        "Da\\User\\Query\\{$name}Query",
+                        "pcrt\\User\\Query\\{$name}Query",
                         function () use ($model) {
                             return $model::find();
                         }
@@ -171,13 +171,13 @@ class Bootstrap implements BootstrapInterface
             $defaultTwoFactorAuthenticationValidators =
                [
                     'google-authenticator' => [
-                        'class' => \Da\User\Validator\TwoFactorCodeValidator::class,
+                        'class' => \pcrt\User\Validator\TwoFactorCodeValidator::class,
                         'description' => Yii::t('usuario', 'Google Authenticator'),
                         'configurationUrl' => 'user/settings/two-factor',
                         'enabled' => true
                     ],
                     'email' => [
-                        'class' => \Da\User\Validator\TwoFactorEmailValidator::class,
+                        'class' => \pcrt\User\Validator\TwoFactorEmailValidator::class,
                         'description' => Yii::t('usuario', 'Email'),
                         'configurationUrl' => 'user/settings/two-factor-email',
                         // Time duration of the code in seconds
@@ -185,7 +185,7 @@ class Bootstrap implements BootstrapInterface
                         'enabled' => true
                     ],
                     'sms' => [
-                        'class' => \Da\User\Validator\TwoFactorTextMessageValidator::class,
+                        'class' => \pcrt\User\Validator\TwoFactorTextMessageValidator::class,
                         'description' => Yii::t('usuario', 'Text message'),
                         'configurationUrl' => 'user/settings/two-factor-sms',
                         // component for sending sms
@@ -373,31 +373,31 @@ class Bootstrap implements BootstrapInterface
 
         $defaults = [
             // --- models
-            'User' => 'Da\User\Model\User',
-            'SocialNetworkAccount' => 'Da\User\Model\SocialNetworkAccount',
-            'Profile' => 'Da\User\Model\Profile',
-            'Token' => 'Da\User\Model\Token',
-            'Assignment' => 'Da\User\Model\Assignment',
-            'Permission' => 'Da\User\Model\Permission',
-            'Role' => 'Da\User\Model\Role',
+            'User' => 'pcrt\User\Model\User',
+            'SocialNetworkAccount' => 'pcrt\User\Model\SocialNetworkAccount',
+            'Profile' => 'pcrt\User\Model\Profile',
+            'Token' => 'pcrt\User\Model\Token',
+            'Assignment' => 'pcrt\User\Model\Assignment',
+            'Permission' => 'pcrt\User\Model\Permission',
+            'Role' => 'pcrt\User\Model\Role',
             'SessionHistory' => SessionHistory::class,
             // --- search
-            'UserSearch' => 'Da\User\Search\UserSearch',
-            'PermissionSearch' => 'Da\User\Search\PermissionSearch',
-            'RoleSearch' => 'Da\User\Search\RoleSearch',
+            'UserSearch' => 'pcrt\User\Search\UserSearch',
+            'PermissionSearch' => 'pcrt\User\Search\PermissionSearch',
+            'RoleSearch' => 'pcrt\User\Search\RoleSearch',
             'SessionHistorySearch' => SessionHistorySearch::class,
             // --- forms
-            'RegistrationForm' => 'Da\User\Form\RegistrationForm',
-            'ResendForm' => 'Da\User\Form\ResendForm',
-            'LoginForm' => 'Da\User\Form\LoginForm',
-            'SettingsForm' => 'Da\User\Form\SettingsForm',
-            'RecoveryForm' => 'Da\User\Form\RecoveryForm',
+            'RegistrationForm' => 'pcrt\User\Form\RegistrationForm',
+            'ResendForm' => 'pcrt\User\Form\ResendForm',
+            'LoginForm' => 'pcrt\User\Form\LoginForm',
+            'SettingsForm' => 'pcrt\User\Form\SettingsForm',
+            'RecoveryForm' => 'pcrt\User\Form\RecoveryForm',
             // --- services
-            'MailService' => 'Da\User\Service\MailService',
+            'MailService' => 'pcrt\User\Service\MailService',
         ];
 
         $routes = [
-            'Da\User\Model' => [
+            'pcrt\User\Model' => [
                 'User',
                 'SocialNetworkAccount',
                 'Profile',
@@ -409,7 +409,7 @@ class Bootstrap implements BootstrapInterface
                 'AbstractAuthItem',
                 'Rule',
             ],
-            'Da\User\Search' => [
+            'pcrt\User\Search' => [
                 'UserSearch',
                 'PermissionSearch',
                 'RoleSearch',
@@ -417,7 +417,7 @@ class Bootstrap implements BootstrapInterface
                 'RuleSearch',
                 'AbstractAuthItemSearch',
             ],
-            'Da\User\Form' => [
+            'pcrt\User\Form' => [
                 'RegistrationForm',
                 'ResendForm',
                 'LoginForm',
@@ -425,7 +425,7 @@ class Bootstrap implements BootstrapInterface
                 'RecoveryForm',
                 'GdprDeleteForm',
             ],
-            'Da\User\Service' => [
+            'pcrt\User\Service' => [
                 'AccountConfirmationService',
                 'AuthItemEditionService',
                 'AuthRuleEditionService',
@@ -447,7 +447,7 @@ class Bootstrap implements BootstrapInterface
                 'UserCreateService',
                 'UserRegisterService',
             ],
-            'Da\User\Helper' => [
+            'pcrt\User\Helper' => [
                 'AuthHelper',
                 'ClassMapHelper',
                 'MigrationHelper',

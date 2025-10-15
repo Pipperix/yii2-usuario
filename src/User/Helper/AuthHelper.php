@@ -9,11 +9,11 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace Da\User\Helper;
+namespace pcrt\User\Helper;
 
-use Da\User\Model\AbstractAuthItem;
-use Da\User\Module;
-use Da\User\Traits\AuthManagerAwareTrait;
+use pcrt\User\Model\AbstractAuthItem;
+use pcrt\User\Module;
+use pcrt\User\Traits\AuthManagerAwareTrait;
 use Yii;
 use yii\helpers\ArrayHelper;
 use yii\rbac\Permission;

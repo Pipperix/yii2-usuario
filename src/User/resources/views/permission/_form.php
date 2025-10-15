@@ -16,7 +16,7 @@ use yii\widgets\ActiveForm;
 
 /**
  * @var yii\web\View $this
- * @var Da\User\Model\Permission $model
+ * @var pcrt\User\Model\Permission $model
  * @var string[] $unassignedItems
  */
 

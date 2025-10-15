@@ -15,7 +15,7 @@ use yii\widgets\ActiveForm;
 /**
  * @var yii\web\View               $this
  * @var yii\widgets\ActiveForm     $form
- * @var \Da\User\Form\RecoveryForm $model
+ * @var \pcrt\User\Form\RecoveryForm $model
  */
 
 $this->title = Yii::t('usuario', 'Reset your password');

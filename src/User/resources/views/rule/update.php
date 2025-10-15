@@ -11,9 +11,9 @@
 
 /**
  * @var yii\web\View $this
- * @var \Da\User\Model\Rule $model
+ * @var \pcrt\User\Model\Rule $model
  * @var string[] $unassignedItems
- * @var \Da\User\Module $module
+ * @var \pcrt\User\Module $module
  */
 
 $this->title = Yii::t('usuario', 'Update rule');

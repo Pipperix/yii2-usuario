@@ -10,7 +10,7 @@
 
 /** @var string $id */
 /** @var string $uri */
-/** @var Da\User\Model\User $user */
+/** @var pcrt\User\Model\User $user */
 ?>
 
 <div class="alert alert-info" id="tfmessage">
